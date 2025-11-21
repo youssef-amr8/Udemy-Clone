@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #ec5252;
+  color: #fff;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+  background: #e6f4ff;
+}
+
+.hero-left h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-left p {
+  margin-bottom: 1rem;
+}
+
+.hero-actions .btn {
+  margin-right: 1rem;
+}
+
+.hero-right img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.categories-section,
+.featured,
+.popular,
+.trusted {
+  padding: 2rem;
+}
+
+.categories-grid,
+.courses-grid,
+.popular-list,
+.company-logos {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.category-card,
+.course-card,
+.popular-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 5px;
+  flex: 1 1 150px;
+  text-align: center;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.company-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.company-logo {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  margin: 0.5rem;
+}
